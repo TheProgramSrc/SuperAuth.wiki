@@ -1,5 +1,5 @@
 # Before Installing the Plugin
-Make sure you downloaded the plugin from [here](https://theprogramsrc.xyz/products/1). Also we recommend you to check the Settings Guide so you can understand the Settings file you're going to customize.
+Make sure you downloaded the plugin from [here](https://theprogramsrc.xyz/products/1). Also we recommend you to check the [Settings Guide](Settings-Guide) so you can understand the Settings file you're going to customize.
 
 # Single Server Setup
 This setup is not recommended but you can use SuperAuth in a single server.
