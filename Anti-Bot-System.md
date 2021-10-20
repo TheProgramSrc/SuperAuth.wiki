@@ -7,4 +7,4 @@ If a user tells you that they got blocked because their ip changed you don't hav
 To disable the setting modify your `AuthSettings.yml` file and set to `false` the section `AntiBots.BlockIPChanges`
 
 # Max Auth Time - Since v2.0.X
-This can be configured in `AuthSettings.yml`, this allows you to limit the authentication time. If the user exceeds the time they will be kicked from the server. For more information about the settings [click here](/SuperAuth/Settings).
+This can be configured in `AuthSettings.yml`, this allows you to limit the authentication time. If the user exceeds the time they will be kicked from the server. For more information about the settings [click here](Settings-Guide).
