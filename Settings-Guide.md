@@ -93,7 +93,7 @@ Auth:
 ```
 
 ## Actions
-Those are the available actions for the AuthSettings: [Click Here](/superauth/AuthActions)
+Those are the available actions for the AuthSettings: [Click Here](/TheProgramSrc/SuperAuth/AuthActions)
   
 # BungeeCord
 This section is only for the BungeeCord Version of SuperAuth
