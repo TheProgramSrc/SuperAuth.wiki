@@ -85,6 +85,7 @@ BlockedActions:
 - INTERACTION # Block the interaction like doors, levers, chests
 - CUSTOM_INVENTORY # Blocks the opening of other plugin GUIs
 - DAMAGE # Blocks the user damage in the server
+- ITEM_DROP # Blocks the dropping of an item
 Auth:
   CommandUsageTimer: 3 # Time in seconds. Every X seconds a message will be sent telling to the user how to use the command /register or /login
   Sessions:
@@ -131,9 +132,5 @@ MySQL: # Those are the settings for DataBase
 Follow these steps in order to create custom translations:
 > This guide will assume you're in the SuperAuth folder usually located in `server_root/plugins/SuperAuth`
 1. Disable the Translation Downloader from the file `PluginData.json` (Change the setting from `true` to `false`).
-2. Copy the file `en_US.lang` located inside the `translations/` folder and rename the new file using the format `language_COUNTRY.lang`.
+2. Copy the file `en.lang` located inside the `translations/` folder and rename the new file using the format `language.lang`. (For example `es.lang` or `ru.lang`)
 3. In your `Settings.yml` file change the value from your current language to your custom format without the `.lang`.
-### How to use the language_COUNTRY format
-Parameters:
-- `language`: An ISO 639 alpha-2 or alpha-3 language code, or a language subtag up to 8 characters in length. See the [Locale class](https://docs.oracle.com/javase/8/docs/api/index.html?java/util/Locale.html) description about valid language values.
-- `COUNTRY`: An ISO 3166 alpha-2 country code or a UN M.49 numeric-3 area code. See the [Locale class](https://docs.oracle.com/javase/8/docs/api/index.html?java/util/Locale.html) description about valid country values.
